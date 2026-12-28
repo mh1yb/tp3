@@ -8,4 +8,13 @@ a:active { color: red; }
  background-color: orange;
  height: 100px;
 }
+input:focus {
+ outline: 2px solid #00B0F0;
+}
+
+style.css
+#news:target {
+ background-color: yellow;
+}
+
 
