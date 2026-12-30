@@ -1,0 +1,18 @@
+iv {
+ width: 66%;
+ background: gold;
+}
+
+.m1 {
+ margin-top: 30px;
+ margin-left: 80px;
+ background: lightblue;
+}
+
+.ex1 {
+ margin: auto;
+}
+
+.ex2 {
+ margin: 20px 0px 0px -20px;
+}
